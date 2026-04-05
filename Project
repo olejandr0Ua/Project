@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "Initial commit: Law Firm Landing Page"
+git branch -M main
+# ЗАМІНИ ПОСИЛАННЯ НА СВІЙ РЕПОЗИТОРІЙ:
+git remote add origin https://github.com/ТВІЙ_НІКНЕЙМ/law-firm.git
+git push -u origin main
